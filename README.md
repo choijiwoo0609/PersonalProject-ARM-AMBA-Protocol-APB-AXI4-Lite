@@ -1,7 +1,7 @@
 ---
 
 ## 📷 시연 화면 (Demo)
-![Demo Image](resource/)
+![Demo Image](resource/media1.mp4)
 
 ---
 
