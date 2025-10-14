@@ -1,10 +1,3 @@
----
-
-## 📷 시연 화면 (Demo)
-![Demo Image](resource/media1.mp4)
-
----
-
 ![대한상공회의소](https://img.shields.io/badge/대한상공회의소_서울기술교육센터-003366?style=flat&logo=git&logoColor=1E90FF)
 ![과정: AI 시스템반도체설계 2기](https://img.shields.io/badge/과정-AI%20시스템반도체설계%202기-FFD700?style=flat&logo=github&logoColor=FFD700)
 ![과목: Memory Controller SoC Peripheral 설계 프로젝트](https://img.shields.io/badge/과목-Memory%20Controller%20SoC%20Peripheral%20설계%20프로젝트-4CAF50?style=flat&logo=databricks&logoColor=white)
@@ -24,7 +17,7 @@
 ### 🔧 툴 (Tools)
 ![Vivado](https://img.shields.io/badge/Xilinx-Vivado-FF8C00?style=flat&logo=xilinx&logoColor=white)
 ![VS Code](https://img.shields.io/badge/Editor-VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![Vitis](https://img.shields.io/badge/Xilinx-Vitis-C0C0C0?style=flat&logo=xilinx&logoColor=E60012)
+![Vitis](https://img.shields.io/badge/Xilinx-Vitis-8B0000?style=flat&logo=xilinx&logoColor=FFD700)
 
 ---
 
