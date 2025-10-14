@@ -1,3 +1,10 @@
+---
+
+## 📷 시연 화면 (Demo)
+![Demo Image](resource/)
+
+---
+
 ![대한상공회의소](https://img.shields.io/badge/대한상공회의소_서울기술교육센터-003366?style=flat&logo=git&logoColor=1E90FF)
 ![과정: AI 시스템반도체설계 2기](https://img.shields.io/badge/과정-AI%20시스템반도체설계%202기-FFD700?style=flat&logo=github&logoColor=FFD700)
 ![과목: 영상처리 기반 SoC 프로젝트](https://img.shields.io/badge/과목-영상처리%20기반%20SoC%20프로젝트-4CAF50?style=flat&logo=databricks&logoColor=white)
@@ -57,11 +64,3 @@
 - NRF24 RF 소자를 이용한 FPGA 보드 간에 무선 데이터 송수신  
 - UART를 통한 FPGA ↔ PC 데이터 연동  
 - PyQt5 GUI 기반 스트라이크/볼/아웃 상태 표시  
-
-
----
-
-## 📷 시연 화면 (Demo)
-![Demo Image](images/demo.png)
-
----
