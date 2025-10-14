@@ -15,7 +15,7 @@
 ---
 
 ### 🔧 툴 (Tools)
-![Vivado](https://img.shields.io/badge/Xilinx-Vivado-FF8C00?style=flat&logo=xilinx&logoColor=white)
+![Vivado](https://img.shields.io/badge/Xilinx-Vivado-FFD700?style=flat&logo=xilinx&logoColor=000000)
 ![VS Code](https://img.shields.io/badge/Editor-VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 ![Vitis](https://img.shields.io/badge/Xilinx-Vitis-8B0000?style=flat&logo=xilinx&logoColor=FFD700)
 
