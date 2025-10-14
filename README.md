@@ -1,6 +1,7 @@
 ---
 
 ## 📷 시연 화면 (Demo)
+- (수정 중)
 ![Demo Image](resource/ppt/발표용/image61.gif)
 
 ---
